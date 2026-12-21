@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namsauhihi.com — Shop Cày Thuê Blox Fruits Uy Tín #1 Việt Nam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --primary: #ea580c;
+      --primary-hover: #c2410c;
+      --danger: #dc2626;
+      --navy: #0f172a;
+      --navy-light: #1e293b;
+      --green: #16a34a;
+      --blue: #2563eb;
+      --gold: #d97706;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    /* Top Notice Bar */
+    .top-bar {
+      background: var(--navy);
+      color: #e2e8f0;
+      font-size: 12.5px;
+      padding: 7px 16px;
+      border-bottom: 1px solid #334155;
+    }
+
+    .top-bar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .top-bar strong {
+      color: #fb923c;
+    }
+
+    .online-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      margin-right: 6px;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+
+    .header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, #ea580c, #dc2626);
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: -0.5px;
+      border: 2px solid #fdba74;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .logo-title {
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.4px;
+      color: var(--navy);
+    }
+
+    .logo-title span {
+      color: var(--primary);
+    }
+
+    .logo-sub {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.3px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #334155;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+    }
+
+    nav a:hover, nav a.active {
+      background: #fff7ed;
+      color: var(--primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 9px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      border-color: var(--border-strong);
+      color: var(--navy);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-alt);
+      border-color: #94a3b8;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    /* Recent Orders Ticker */
+    .ticker-wrap {
+      background: #fffbeb;
+      border-bottom: 1px solid #fde68a;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 7px 0;
+      font-size: 12.5px;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      gap: 32px;
+      animation: ticker 34s linear infinite;
+      padding-left: 16px;
+    }
+
+    .ticker-wrap:hover .ticker-track {
+      animation-play-state: paused;
+    }
+
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #78350f;
+    }
+
+    .ticker-item b {
+      color: #0f172a;
+    }
+
+    .ticker-item .time {
+      color: #92400e;
+      font-size: 11.5px;
+    }
+
+    @keyframes ticker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Container */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+
+    /* Hero + Leaderboard Grid */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 330px;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .hero-banner {
+      background: linear-gradient(125deg, #0f172a 0%, #1e293b 55%, #7c2d12 100%);
+      border-radius: 10px;
+      border: 1px solid #334155;
+      padding: 28px 30px;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      min-height: 290px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(234, 88, 12, 0.2);
+      border: 1px solid #fb923c;
+      color: #fed7aa;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      width: fit-content;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .hero-banner h1 {
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 10px;
+      max-width: 580px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-banner h1 span {
+      color: #fb923c;
+    }
+
+    .hero-banner p {
+      font-size: 14.5px;
+      color: #cbd5e1;
+      max-width: 520px;
+      margin-bottom: 20px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 16px;
+      margin-top: auto;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 20px;
+      font-weight: 900;
+      color: #fff;
+    }
+
+    .stat-box span {
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+
+    /* Top Deposit Sidebar */
+    .leaderboard {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lb-head {
+      background: var(--navy);
+      color: #fff;
+      padding: 12px 16px;
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .lb-head span {
+      font-size: 11px;
+      background: var(--primary);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    .lb-list {
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .lb-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 9px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .lb-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 700;
+    }
+
+    .rank {
+      width: 22px;
+      height: 22px;
+      border-radius: 4px;
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 900;
+      color: #fff;
+      background: #64748b;
+    }
+
+    .rank-1 { background: #dc2626; }
+    .rank-2 { background: #ea580c; }
+    .rank-3 { background: #d97706; }
+
+    .lb-amount {
+      font-weight: 800;
+      color: var(--danger);
+      font-size: 12.5px;
+    }
+
+    .lb-foot {
+      padding: 10px 12px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+
+    /* Section Header & Filter Bar */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-transform: uppercase;
+      letter-spacing: -0.2px;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 5px;
+      height: 22px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .pill.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+    }
+
+    .pill .count {
+      opacity: 0.75;
+      font-size: 11.5px;
+      margin-left: 4px;
+    }
+
+    .search-sort {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input, .sort-select {
+      font-family: inherit;
+      font-size: 13.5px;
+      padding: 9px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .search-input:focus, .sort-select:focus {
+      border-color: var(--primary);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: #94a3b8;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .thumb {
+      height: 132px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 12px;
+      color: #fff;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .thumb-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.18;
+      background-image: radial-gradient(#ffffff 1px, transparent 1px);
+      background-size: 14px 14px;
+    }
+
+    .thumb-badge {
+      position: absolute;
+      top: 9px;
+      left: 9px;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      background: rgba(15, 23, 42, 0.85);
+      color: #fde047;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .thumb-code {
+      position: absolute;
+      top: 9px;
+      right: 9px;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: rgba(0, 0, 0, 0.45);
+      color: #f1f5f9;
+    }
+
+    .thumb-title {
+      position: relative;
+      font-size: 17px;
+      font-weight: 900;
+      line-height: 1.15;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.45);
+    }
+
+    .thumb-sub {
+      position: relative;
+      font-size: 11.5px;
+      font-weight: 600;
+      opacity: 0.92;
+      margin-top: 2px;
+    }
+
+    .card-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .card-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .card-meta span strong {
+      color: #334155;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 6px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .price-now {
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--danger);
+    }
+
+    .price-old {
+      font-size: 12px;
+      color: #94a3b8;
+      text-decoration: line-through;
+      font-weight: 600;
+    }
+
+    .btn-buy {
+      width: 100%;
+      background: var(--primary);
+      color: #fff;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 9px 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-buy:hover {
+      background: var(--primary-hover);
+    }
+
+    /* Info Strip */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .trust-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+    }
+
+    .trust-box strong {
+      display: block;
+      font-size: 14px;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .trust-box span {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      border-top: 3px solid var(--primary);
+      padding: 28px 16px 20px;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 24px;
+    }
+
+    footer h4 {
+      color: #fff;
+      font-size: 14.5px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    footer p, footer li {
+      color: #94a3b8;
+      margin-bottom: 6px;
+      list-style: none;
+    }
+
+    .footer-bottom {
+      max-width: 1240px;
+      margin: 20px auto 0;
+      padding-top: 14px;
+      border-top: 1px solid #334155;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12.5px;
+      color: #94a3b8;
+    }
+
+    /* Loading Overlay */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+
+    .overlay.show {
+      display: flex;
+    }
+
+    .loader-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 24px 28px;
+      text-align: center;
+      max-width: 360px;
+      width: 100%;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 4px solid #e2e8f0;
+      border-top-color: var(--primary);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      margin: 0 auto 14px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Troll Modal Receipt */
+    .troll-card {
+      background: #fff;
+      border-radius: 12px;
+      max-width: 470px;
+      width: 100%;
+      overflow: hidden;
+      border: 2px solid var(--navy);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.45);
+      animation: popShake 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+      z-index: 102;
+    }
+
+    @keyframes popShake {
+      0% { transform: scale(0.75) rotate(-2deg); opacity: 0; }
+      45% { transform: scale(1.04) rotate(1.5deg); opacity: 1; }
+      70% { transform: scale(0.98) rotate(-1deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+
+    .troll-head {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .troll-head .status {
+      background: #dc2626;
+      color: #fff;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+
+    .troll-body {
+      padding: 22px 20px;
+      text-align: center;
+    }
+
+    .troll-main-msg {
+      background: #fef2f2;
+      border: 2px dashed #dc2626;
+      color: #b91c1c;
+      font-size: 22px;
+      font-weight: 900;
+      line-height: 1.35;
+      padding: 16px 14px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    .receipt {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      text-align: left;
+      font-size: 12.5px;
+      margin-bottom: 18px;
+    }
+
+    .receipt-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+
+    .receipt-row:last-child {
+      border-bottom: none;
+    }
+
+    .receipt-row span {
+      color: var(--text-muted);
+    }
+
+    .receipt-row strong {
+      color: var(--navy);
+    }
+
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 101;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 720px) {
+      nav { display: none; }
+      .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .footer-inner { grid-template-columns: 1fr; }
+      .trust-strip { grid-template-columns: 1fr; }
+      .hero-banner { padding: 20px; }
+    }
+
+    @media (max-width: 460px) {
+      .product-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div><span class="online-dot"></span>Hệ thống <strong>Namsauhihi.com</strong> đang hoạt động 24/7 — Tự động tiếp nhận đơn sau 30 giây</div>
+      <div>Hotline CSKH: <strong>0988.xxx.xxx</strong> | Zalo Support: <strong>Namsauhihi.com</strong></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <div class="logo-mark">N6</div>
+        <div class="logo-text">
+          <span class="logo-title">NAMSAUHIHI<span>.COM</span></span>
+          <span class="logo-sub">SHOP CÀY THUÊ BLOX FRUITS</span>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#" class="active">Trang chủ</a>
+        <a href="#services">Bảng giá cày thuê</a>
+        <a href="#services" onclick="setFilter('V4')">Tộc V4 Full Gear</a>
+        <a href="#services" onclick="setFilter('Kiếm & Súng')">Săn Kiếm/Súng</a>
+        <a href="#footer">Bảo hành</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-outline" onclick="openTroll('Đăng nhập tài khoản', '0đ')">Đăng nhập</button>
+        <button class="btn btn-primary" onclick="openTroll('Nạp tiền tự động (ATM/Thẻ)', 'Khuyến mãi +15%')">Nạp tiền</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker-track" id="ticker-track"></div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Hero + Leaderboard -->
+    <section class="hero-grid">
+      <div class="hero-banner">
+        <div>
+          <div class="hero-badge">🔥 Cập nhật bảng giá tháng 12/2026</div>
+          <h1>Dịch Vụ Cày Thuê <span>Blox Fruits</span> Tốc Độ Cao Tại Namsauhihi.com</h1>
+          <p>Đội ngũ cày tay 100%, không dùng tool/script, bảo mật tài khoản tuyệt đối. Hoàn thành đúng hẹn mọi dịch vụ từ Up Level, V4 Full Gear, Săn CDK, Soul Guitar đến Leviathan.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <strong>48.920+</strong>
+            <span>Đơn đã hoàn thành</span>
+          </div>
+          <div class="stat-box">
+            <strong>15 - 45 phút</strong>
+            <span>Thời gian nhận đơn</span>
+          </div>
+          <div class="stat-box">
+            <strong>100% Tay</strong>
+            <span>Nói không với hack</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="leaderboard">
+        <div class="lb-head">
+          🏆 Top Nạp Tháng 12
+          <span>LIVE</span>
+        </div>
+        <div class="lb-list">
+          <div class="lb-row">
+            <div class="lb-left"><span class="rank rank-1">1</span> minhkhoi***</div>
+            <div class="lb-amount">14.500.000đ</div>
+          </div>
+          <div class="lb-row">
+            <div class="lb-left"><span class="rank rank-2">2</span> ducanh_bf***</div>
+            <div class="lb-amount">9.250.000đ</div>
+          </div>
+          <div class="lb-row">
+            <div class="lb-left"><span class="rank rank-3">3</span> hoanggia***</div>
+            <div class="lb-amount">6.800.000đ</div>
+          </div>
+          <div class="lb-row">
+            <div class="lb-left"><span class="rank">4</span> baochau9x***</div>
+            <div class="lb-amount">4.120.000đ</div>
+          </div>
+          <div class="lb-row">
+            <div class="lb-left"><span class="rank">5</span> su_ngau***</div>
+            <div class="lb-amount">2.990.000đ</div>
+          </div>
+        </div>
+        <div class="lb-foot">
+          <button class="btn btn-primary" style="width:100%;" onclick="openTroll('Nạp tiền đua Top Tháng 12', 'Từ 10.000đ')">NẠP TIỀN NGAY</button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="section-head">
+        <h2 class="section-title">Danh Mục Cày Thuê Blox Fruits</h2>
+        <span style="font-size:13px; color:var(--text-muted); font-weight:600;" id="result-count">Hiển thị 14 gói dịch vụ</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-pills" id="filter-pills"></div>
+        <div class="search-sort">
+          <input type="text" id="search-input" class="search-input" placeholder="Tìm nhanh: CDK, Tộc V4, Level Max, Sanguine, Leviathan..." oninput="renderProducts()" />
+          <select id="sort-select" class="sort-select" onchange="renderProducts()">
+            <option value="default">Sắp xếp: Mặc định</option>
+            <option value="asc">Giá: Thấp đến cao</option>
+            <option value="desc">Giá: Cao đến thấp</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="trust-box">
+        <strong>🛡️ Bảo hành chống Ban 100%</strong>
+        <span>Đền bù gấp đôi giá trị đơn nếu phát hiện cày bằng tool/script bên thứ ba.</span>
+      </div>
+      <div class="trust-box">
+        <strong>⚡ Xử lý đơn siêu tốc</strong>
+        <span>Hệ thống Namsauhihi.com tự động phân đơn cho thợ cày ngay sau khi đặt.</span>
+      </div>
+      <div class="trust-box">
+        <strong>🔒 Bảo mật thông tin</strong>
+        <span>Khuyến nghị bật xác minh 2 bước và đổi mật khẩu ngay sau khi hoàn tất.</span>
+      </div>
+      <div class="trust-box">
+        <strong>💬 Hỗ trợ 24/7 qua Zalo</strong>
+        <span>Cập nhật tiến độ trực tiếp từng mốc Level, Gear hoặc nguyên liệu đã farm.</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div>
+        <h4>NAMSAUHIHI.COM</h4>
+        <p>Hệ thống cung cấp dịch vụ cày thuê Blox Fruits giá rẻ, uy tín hàng đầu dành cho game thủ Việt Nam. Giá cả minh bạch, không phát sinh phụ phí.</p>
+      </div>
+      <div>
+        <h4>Dịch vụ nổi bật</h4>
+        <ul>
+          <li>• Cày Level 1 - Max Sea 1, 2, 3</li>
+          <li>• Up Tộc V4 Full Gear (5/5)</li>
+          <li>• Săn Cursed Dual Katana & Soul Guitar</li>
+          <li>• Săn Leviathan & Sanguine Art</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Thông tin liên hệ</h4>
+        <ul>
+          <li>• Website: Namsauhihi.com</li>
+          <li>• Thời gian làm việc: 08:00 - 24:00 (Mỗi ngày)</li>
+          <li>• Hỗ trợ: Zalo / Fanpage chính chủ</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Namsauhihi.com. All rights reserved.</span>
+      <span>Thiết kế tối ưu cho cộng đồng Blox Fruits Việt Nam.</span>
+    </div>
+  </footer>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Loader Overlay -->
+  <div class="overlay" id="loader-overlay">
+    <div class="loader-box">
+      <div class="spinner"></div>
+      <h3 style="font-size:16px; color:var(--navy); margin-bottom:4px;">Đang kết nối máy chủ Namsauhihi.com...</h3>
+      <p style="font-size:13px; color:var(--text-muted);" id="loader-sub">Vui lòng chờ trong giây lát</p>
+    </div>
+  </div>
+
+  <!-- Troll Receipt Modal -->
+  <div class="overlay" id="troll-overlay" onclick="if(event.target === this) closeTroll()">
+    <div class="troll-card">
+      <div class="troll-head">
+        <span>BIÊN LAI HỆ THỐNG — NAMSAUHIHI.COM</span>
+        <span class="status">ĐÃ XỬ LÝ</span>
+      </div>
+      <div class="troll-body">
+        <div class="troll-main-msg">
+          Haha đúng Su Ngâu đã bị lừa ez kid😏
+        </div>
+        <div class="receipt">
+          <div class="receipt-row"><span>Mã giao dịch</span><strong id="rc-id">#NS000000</strong></div>
+          <div class="receipt-row"><span>Dịch vụ vừa chọn</span><strong id="rc-name">-</strong></div>
+          <div class="receipt-row"><span>Số tiền tạm tính</span><strong id="rc-price">-</strong></div>
+          <div class="receipt-row"><span>Thời gian</span><strong id="rc-time">-</strong></div>
+          <div class="receipt-row"><span>Trạng thái</span><strong style="color:#dc2626;">Bị Troll thành công</strong></div>
+        </div>
+        <button class="btn btn-primary" style="width:100%; padding:11px;" onclick="closeTroll()">ĐÓNG LẠI (CAY QUÁ 😆)</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PRODUCTS = [
+      { id: "NS01", cat: "Level", name: "Cày Level 1 → Max (2600)", sub: "Combo Sea 1 + 2 + 3", badge: "BÁN CHẠY", time: "12 - 24 giờ", sold: 3421, price: 45000, old: 70000, bg: "linear-gradient(135deg, #1d4ed8, #0f172a)" },
+      { id: "NS02", cat: "Level", name: "Cày Level 1500 → Max", sub: "Full khu vực Sea 3", badge: "HOT", time: "6 - 10 giờ", sold: 2190, price: 25000, old: 40000, bg: "linear-gradient(135deg, #0369a1, #1e293b)" },
+      { id: "NS03", cat: "Level", name: "Cày Level 700 → 1500", sub: "Mở khóa Sea 3 siêu tốc", badge: "GIÁ RẺ", time: "4 - 8 giờ", sold: 1840, price: 20000, old: 35000, bg: "linear-gradient(135deg, #0f766e, #0f172a)" },
+      { id: "NS04", cat: "V4", name: "Up Tộc V4 Full Gear (5/5)", sub: "Bao trọn Trial + Train", badge: "VIP", time: "1 - 2 ngày", sold: 1560, price: 150000, old: 220000, bg: "linear-gradient(135deg, #991b1b, #450a0a)" },
+      { id: "NS05", cat: "V4", name: "Kéo 1 Gear Tộc V4", sub: "Nhận mọi tộc (Shark/Angel/Cyborg...)", badge: "NHANH", time: "1 - 3 giờ", sold: 2875, price: 35000, old: 50000, bg: "linear-gradient(135deg, #b91c1c, #1e1b4b)" },
+      { id: "NS06", cat: "V4", name: "Lấy Tộc Cyborg / Ghoul V3", sub: "Kèm hỗ trợ làm nhiệm vụ", badge: "ƯU ĐÃI", time: "2 - 5 giờ", sold: 1120, price: 40000, old: 60000, bg: "linear-gradient(135deg, #4338ca, #0f172a)" },
+      { id: "NS07", cat: "Kiếm & Súng", name: "Săn Cursed Dual Katana (CDK)", sub: "Yama + Tushita + Full Quest", badge: "TOP 1", time: "6 - 12 giờ", sold: 2980, price: 60000, old: 95000, bg: "linear-gradient(135deg, #c2410c, #451a03)" },
+      { id: "NS08", cat: "Kiếm & Súng", name: "Lấy Soul Guitar (Full NL)", sub: "Bao xương, Ectoplasm, Dark Fragment", badge: "HOT", time: "4 - 8 giờ", sold: 1930, price: 50000, old: 80000, bg: "linear-gradient(135deg, #7e22ce, #1e1b4b)" },
+      { id: "NS09", cat: "Kiếm & Súng", name: "Săn True Triple Katana (TTK)", sub: "Full 3 kiếm huyền thoại + 300 mas", badge: "HIẾM", time: "1 - 2 ngày", sold: 840, price: 90000, old: 140000, bg: "linear-gradient(135deg, #15803d, #052e16)" },
+      { id: "NS10", cat: "Kiếm & Súng", name: "Săn Fox Lamp (Đèn Cáo)", sub: "Săn Kitsune Island tự động", badge: "MỚI", time: "4 - 12 giờ", sold: 910, price: 75000, old: 110000, bg: "linear-gradient(135deg, #ea580c, #7c2d12)" },
+      { id: "NS11", cat: "Melee & Sea", name: "Lấy Sanguine Art (Full NL)", sub: "Kéo tim Leviathan + nguyên liệu", badge: "SIÊU HOT", time: "1 ngày", sold: 1470, price: 110000, old: 160000, bg: "linear-gradient(135deg, #be123c, #0f172a)" },
+      { id: "NS12", cat: "Melee & Sea", name: "Up Godhuman (All Melee 400)", sub: "Full 5000 Fragment + 5M Beli", badge: "UY TÍN", time: "12 - 24 giờ", sold: 2340, price: 85000, old: 130000, bg: "linear-gradient(135deg, #b45309, #1c1917)" },
+      { id: "NS13", cat: "Melee & Sea", name: "Kéo Tim Leviathan về Tiki", sub: "Team đủ người, tỷ lệ cao", badge: "HOT", time: "2 - 6 giờ", sold: 1090, price: 70000, old: 100000, bg: "linear-gradient(135deg, #0e7490, #082f49)" },
+      { id: "NS14", cat: "Beli & Frag", name: "Farm 20.000 Fragment + 15M Beli", sub: "Tự động Raid + Sea Beast", badge: "TIẾT KIỆM", time: "3 - 6 giờ", sold: 2610, price: 30000, old: 50000, bg: "linear-gradient(135deg, #4d7c0f, #14532d)" }
+    ];
+
+    const TICKER_DATA = [
+      { user: "huyhoang***", item: "Up Tộc V4 Full Gear (5/5)", time: "1 phút trước" },
+      { user: "quangminh***", item: "Săn Cursed Dual Katana (CDK)", time: "2 phút trước" },
+      { user: "ngocanh_2k***", item: "Cày Level 1 → Max (2600)", time: "4 phút trước" },
+      { user: "su_ngau***", item: "Săn Sanguine Art (Full NL)", time: "5 phút trước" },
+      { user: "tuananh99***", item: "Lấy Soul Guitar (Full NL)", time: "7 phút trước" },
+      { user: "khanhlinh***", item: "Farm 20.000 Fragment", time: "9 phút trước" }
+    ];
+
+    let activeCat = "Tất cả";
+
+    function formatVND(num) {
+      return num.toLocaleString("vi-VN") + "đ";
+    }
+
+    function initTicker() {
+      const track = document.getElementById("ticker-track");
+      const html = [...TICKER_DATA, ...TICKER_DATA].map(t => `
+        <span class="ticker-item">
+          ✅ <b>${t.user}</b> vừa đặt gói <b>${t.item}</b> tại Namsauhihi.com <span class="time">(${t.time})</span>
+        </span>
+      `).join("");
+      track.innerHTML = html;
+    }
+
+    function renderFilters() {
+      const cats = ["Tất cả", ...new Set(PRODUCTS.map(p => p.cat))];
+      const wrap = document.getElementById("filter-pills");
+      wrap.innerHTML = cats.map(cat => {
+        const count = cat === "Tất cả" ? PRODUCTS.length : PRODUCTS.filter(p => p.cat === cat).length;
+        return `<button class="pill ${activeCat === cat ? "active" : ""}" onclick="setFilter('${cat}')">${cat}<span class="count">(${count})</span></button>`;
+      }).join("");
+    }
+
+    function setFilter(cat) {
+      activeCat = cat;
+      renderFilters();
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const q = document.getElementById("search-input").value.trim().toLowerCase();
+      const sort = document.getElementById("sort-select").value;
+
+      let list = PRODUCTS.filter(p => {
+        const matchCat = activeCat === "Tất cả" || p.cat === activeCat;
+        const matchQ = !q || p.name.toLowerCase().includes(q) || p.sub.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      if (sort === "asc") list.sort((a, b) => a.price - b.price);
+      if (sort === "desc") list.sort((a, b) => b.price - a.price);
+
+      document.getElementById("result-count").textContent = `Hiển thị ${list.length} gói dịch vụ`;
+
+      const grid = document.getElementById("product-grid");
+      if (!list.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:36px; background:#fff; border:1px solid var(--border); border-radius:8px; color:var(--text-muted); font-weight:600;">Không tìm thấy gói cày thuê phù hợp.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => `
+        <article class="card">
+          <div class="thumb" style="background:${p.bg};">
+            <div class="thumb-pattern"></div>
+            <span class="thumb-badge">${p.badge}</span>
+            <span class="thumb-code">#${p.id}</span>
+            <div class="thumb-title">${p.name}</div>
+            <div class="thumb-sub">${p.sub}</div>
+          </div>
+          <div class="card-body">
+            <div class="card-title">${p.name}</div>
+            <div class="card-meta">
+              <span>• Danh mục: <strong>${p.cat}</strong></span>
+              <span>• Hoàn thành: <strong>${p.time}</strong></span>
+              <span>• Đã bán: <strong>${p.sold.toLocaleString("vi-VN")} đơn</strong></span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">${formatVND(p.price)}</span>
+              <span class="price-old">${formatVND(p.old)}</span>
+            </div>
+            <button class="btn-buy" onclick="openTroll('${p.name.replace(/'/g, "\\'")}', '${formatVND(p.price)}')">Đặt Cày Ngay</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    // Play funny sound via Web Audio API
+    function playTrollSound() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        const ctx = new AudioCtx();
+        const notes = [523.25, 493.88, 466.16, 440.0];
+        notes.forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = i === 3 ? "sawtooth" : "triangle";
+          osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.16);
+          if (i === 3) {
+            osc.frequency.exponentialRampToValueAtTime(220, ctx.currentTime + i * 0.16 + 0.45);
+          }
+          gain.gain.setValueAtTime(0.12, ctx.currentTime + i * 0.16);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.16 + (i === 3 ? 0.5 : 0.15));
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + i * 0.16);
+          osc.stop(ctx.currentTime + i * 0.16 + (i === 3 ? 0.52 : 0.16));
+        });
+      } catch (e) {}
+    }
+
+    // Simple confetti
+    function fireConfetti() {
+      const canvas = document.getElementById("confetti-canvas");
+      const ctx = canvas.getContext("2d");
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const colors = ["#ea580c", "#dc2626", "#facc15", "#22c55e", "#2563eb", "#0f172a"];
+      const pieces = Array.from({ length: 85 }, () => ({
+        x: Math.random() * canvas.width,
+        y: -10 - Math.random() * 80,
+        w: 6 + Math.random() * 7,
+        h: 6 + Math.random() * 7,
+        vx: (Math.random() - 0.5) * 4,
+        vy: 3 + Math.random() * 5,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * 360
+      }));
+      let frame = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += 5;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        });
+        frame++;
+        if (frame < 110) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      draw();
+    }
+
+    function openTroll(serviceName, priceText) {
+      const loader = document.getElementById("loader-overlay");
+      const troll = document.getElementById("troll-overlay");
+      document.getElementById("loader-sub").textContent = `Đang tạo đơn: ${serviceName}`;
+      loader.classList.add("show");
+
+      setTimeout(() => {
+        loader.classList.remove("show");
+        const now = new Date();
+        document.getElementById("rc-id").textContent = "#NS" + Math.floor(100000 + Math.random() * 899999);
+        document.getElementById("rc-name").textContent = serviceName;
+        document.getElementById("rc-price").textContent = priceText;
+        document.getElementById("rc-time").textContent = now.toLocaleTimeString("vi-VN") + " " + now.toLocaleDateString("vi-VN");
+        troll.classList.add("show");
+        playTrollSound();
+        fireConfetti();
+      }, 420);
+    }
+
+    function closeTroll() {
+      document.getElementById("troll-overlay").classList.remove("show");
+    }
+
+    initTicker();
+    renderFilters();
+    renderProducts();
+  </script>
+</body>
+</html>
